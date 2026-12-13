@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-labelledby="title desc">
+  <title id="title">Has It Been Done?</title>
+  <desc id="desc">A magnifying glass compares a paper with its implementation. A research skill for Codex.</desc>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".18">
+      <stop stop-color="#101c30"/>
+      <stop offset="1" stop-color="#143949"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.35" fill="#93dace" opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white"/>
+    </linearGradient>
+    <mask id="right"><rect x="670" width="530" height="264" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1200" height="264" rx="18" fill="url(#ink)"/>
+  <rect width="1200" height="264" rx="18" fill="url(#grid)" mask="url(#right)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M59 56h33" stroke="#f7c371" stroke-width="4"/>
+    <text x="108" y="62" font-size="17" font-weight="bold" letter-spacing="3.6" fill="#8ce5d2">CODEX RESEARCH SKILL</text>
+    <text x="55" y="151" font-size="82" font-weight="bold" letter-spacing="-3" fill="#fbfaf3">Has It Been Done<tspan fill="#f7c371">?</tspan></text>
+    <text x="60" y="207" font-size="26" fill="#cadde4">Check the papers. Trace the code. Test the claim.</text>
+  </g>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(-10 899 129)">
+      <rect x="821" y="39" width="147" height="175" rx="9" fill="#f7f6ee"/>
+      <path d="M844 65h71m-71 12h47" stroke="#1c4250" stroke-width="6"/>
+      <path d="M844 96h97m-97 11h90m-90 11h53m-53 64h91m-91 11h68" stroke="#88a8ae" stroke-width="3.5"/>
+      <path d="M845 162l19-20 17 10 23-22 21 7" fill="none" stroke="#16877d" stroke-width="5"/>
+    </g>
+    <g transform="rotate(7 1025 132)">
+      <rect x="934" y="58" width="173" height="139" rx="11" stroke="#7adacd" stroke-width="2.5" fill="#0d2534"/>
+      <path d="M934 87h173" stroke="#407079" stroke-width="2"/>
+      <circle cx="950" cy="73" r="3.5" fill="#ffbb72"/>
+      <circle cx="963" cy="73" r="3.5" fill="#81e3cc"/>
+      <circle cx="976" cy="73" r="3.5" fill="#70929e"/>
+      <path d="M957 106h39m12 0h34m-67 34h62m11 0h22m-113 34h55" stroke="#7ed9cb" stroke-width="5"/>
+      <path d="M975 123h52m13 0h39m-84 34h50" stroke="#9bb6cb" stroke-width="5"/>
+    </g>
+    <path d="M988 181l58 52" stroke="#0d2534" stroke-width="23"/>
+    <path d="M988 181l58 52" stroke="#f7c371" stroke-width="14"/>
+    <circle cx="949" cy="148" r="57" fill="#0d2534" stroke="#0d2534" stroke-width="12"/>
+    <circle cx="949" cy="148" r="57" fill="#193d49" stroke="#f7c371" stroke-width="7"/>
+    <path d="M930 135l-15 13 15 13m38-26 15 13-15 13m-13-34-12 42" stroke="#a6f3de" stroke-width="6" fill="none"/>
+  </g>
+</svg>

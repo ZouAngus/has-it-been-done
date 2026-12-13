@@ -1,0 +1,12 @@
+# Python runtime files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
