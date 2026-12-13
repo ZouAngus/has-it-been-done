@@ -1,0 +1,4 @@
+interface:
+  display_name: "Has It Been Done?"
+  short_description: "Check research ideas against papers and working code"
+  default_prompt: "Use $has-it-been-done to check my research idea against papers and code, then identify the strongest counterexample and a decisive test."
